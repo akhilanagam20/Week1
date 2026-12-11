@@ -1,0 +1,8 @@
+a=int(input("enter amount "))
+b=int(input("enter time"))
+c=int(input("enter interest rate"))
+interest=(a*(1+c/100)**b)-1
+print('amount ',a,'time ',b, 'rate',c)
+d=input('if it is ok then enter ok : ')
+if (d=='ok'):
+    print('interest = ',interest)
