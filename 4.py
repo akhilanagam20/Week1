@@ -1,11 +1,21 @@
-a=int(input('enter a number'))
-b=int(input('enter a number'))
-c=int(input('enter a number'))
 
-if (a>b and a>c):
-    print(a,'is greater')
-elif (b>c):
-    print(b,'is greater')
-    
+a = int(input("Enter number: "))
+b = int(input("Enter number: "))
+c = int(input("Enter number: "))
+
+if (a > b and a > c):
+    max = a
+elif (b > c):
+    max = b
 else:
-    print(c,'is greater')
+    max = c
+
+if (a < b and a < c):
+    min = a
+elif (b < c):
+    min = b
+else:
+    min = c
+
+print("Maximum number is:", max)
+print("Minimum number is:", min)
